@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bloom Bouquet Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h1>🌸 Bloom Bouquet Shop</h1>
+        <ul>
+            <li><a href="#" onclick="showHome()">Home</a></li>
+            <li><a href="#" onclick="showFlowers()">Flowers</a></li>
+            <li><a href="#" onclick="showAbout()">About</a></li>
+            <li><a href="#" onclick="showContact()">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Content Area -->
+    <div id="content">
+        <h2>Welcome to Bloom Bouquet Shop</h2>
+        <p>Fresh flowers for every special moment 💐</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<style>
+    body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff7f9;
+}
+
+nav {
+    background-color: #d6336c;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+#content {
+    padding: 40px;
+    text-align: center;
+}
+
+.flower-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px;
+    display: inline-block;
+    width: 220px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.flower-card h3 {
+    color: #d6336c;
+}
+</style>
+
+<script>
+    function showHome() {
+    document.getElementById("content").innerHTML = `
+        <h2>Welcome to Bloom Bouquet Shop 🌸</h2>
+        <p>We provide fresh and beautiful bouquets for all occasions.</p>
+    `;
+}
+
+function showFlowers() {
+    document.getElementById("content").innerHTML = `
+        <h2>Available Flowers 💐</h2>
+
+        <div class="flower-card">
+            <h3>Rose Bouquet</h3>
+            <p>Price: ₹500</p>
+        </div>
+
+        <div class="flower-card">
+            <h3>Lily Bouquet</h3>
+            <p>Price: ₹650</p>
+        </div>
+
+        <div class="flower-card">
+            <h3>Tulip Bouquet</h3>
+            <p>Price: ₹750</p>
+        </div>
+
+        <div class="flower-card">
+            <h3>Orchid Bouquet</h3>
+            <p>Price: ₹900</p>
+        </div>
+    `;
+}
+
+function showAbout() {
+    document.getElementById("content").innerHTML = `
+        <h2>About Us 🌼</h2>
+        <p>
+            Bloom Bouquet Shop offers hand-picked flowers with love.
+            Our goal is to make your moments special with fresh bouquets.
+        </p>
+    `;
+}
+
+function showContact() {
+    document.getElementById("content").innerHTML = `
+        <h2>Contact Us 📞</h2>
+        <p>Email: bloombouquet@gmail.com</p>
+        <p>Phone: +91 98765 43210</p>
+    `;
+}
+</script>
